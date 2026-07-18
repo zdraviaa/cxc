@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurora — Jordan Ellis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<nav class="nav-rail" aria-label="Primary">
+  <div class="nav-rail__progress"><span></span></div>
+  <span class="nav-rail__logo">JORDAN ELLIS</span>
+  <ul class="nav-rail__list">
+    <li><a class="nav-rail__link" href="../index.html" data-section="hero">Home</a></li>
+    <li><a class="nav-rail__link" href="../index.html#work" data-section="work" aria-current="true">Work</a></li>
+    <li><a class="nav-rail__link" href="../index.html#about" data-section="about">About</a></li>
+    <li><a class="nav-rail__link" href="../index.html#contact" data-section="contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO — replace background-image with a real photo: url('../assets/aurora-hero.jpg') -->
+<header class="project-hero" style="background-image:linear-gradient(160deg,#1c1a3a,#3730A3);">
+  <div class="project-hero__content">
+    <p class="eyebrow" style="color:rgba(255,255,255,0.75);">Fintech {{TAGLINE}}middot; Onboarding</p>
+    <h1>Aurora</h1>
+    <p>Redesigning the first five minutes of a fintech app so fewer people abandon signup before they ever see their account.</p>
+  </div>
+</header>
+
+<!-- PROCESS GALLERY — diagonal split, drop in process photos here.
+     Replace each background-image with: url('../assets/aurora-process-1.jpg') etc. -->
+<div class="process">
+  <div class="process__panel" style="background-image:linear-gradient(160deg,#1c1a3a,#3730A3);">
+    <span>Research &amp; discovery</span>
+  </div>
+  <div class="process__panel" style="background-image:linear-gradient(200deg,#0B0B0F,#3730A3);">
+    <span>Prototyping</span>
+  </div>
+</div>
+
+<section class="project-section" style="background:var(--paper);">
+  <p class="eyebrow">The problem</p>
+  <h2>Signup that lost people before they arrived</h2>
+  <p>Onboarding asked for identity verification before explaining why. Drop-off was highest on the second screen, where the value of continuing wasn't yet clear.</p>
+</section>
+
+<section class="project-section" style="background:#3730A3; color:#fff;">
+  <p class="eyebrow" style="color:rgba(255,255,255,0.75);">The outcome</p>
+  <h2>A flow people finished, and trusted</h2>
+  <p>Reordering steps around a single visible progress indicator, and moving verification later, kept the value proposition in view for the whole flow.</p>
+</section>
+
+<nav class="project-nav" aria-label="Project navigation">
+  <a href="../work/index.html">← All projects</a>
+  <a href="fieldnote.html">Next: Fieldnote →</a>
+</nav>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

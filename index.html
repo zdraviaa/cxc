@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jordan Ellis — UX Designer</title>
+<meta name="description" content="Jordan Ellis, UX designer — case studies in product design, systems, and research.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAV RAIL -->
+<nav class="nav-rail" aria-label="Primary">
+  <div class="nav-rail__progress"><span></span></div>
+  <span class="nav-rail__logo">JORDAN ELLIS</span>
+  <ul class="nav-rail__list">
+    <li><a class="nav-rail__link" href="#hero" data-section="hero" aria-current="true">Home</a></li>
+    <li><a class="nav-rail__link" href="#work" data-section="work">Work</a></li>
+    <li><a class="nav-rail__link" href="#about" data-section="about">About</a></li>
+    <li><a class="nav-rail__link" href="#contact" data-section="contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="hero">
+  <div class="hero__split"></div>
+  <div class="hero__content">
+    <p class="eyebrow hero__eyebrow">UX Designer — Product &amp; Systems</p>
+    <h1 class="hero__title">I design the parts people don't notice, and remember anyway.</h1>
+    <p class="hero__sub">Jordan Ellis. Four years turning ambiguous problems into interfaces people trust — from fintech onboarding to accessibility-first design systems.</p>
+  </div>
+  <span class="hero__scroll">Scroll ↓</span>
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>RESEARCH · SYSTEMS · INTERACTION · PROTOTYPING · ACCESSIBILITY · </span>
+    <span>RESEARCH · SYSTEMS · INTERACTION · PROTOTYPING · ACCESSIBILITY · </span>
+  </div>
+</div>
+
+<!-- WORK -->
+<section class="work" id="work">
+  <div class="work__header">
+    <p class="eyebrow">Selected Work</p>
+    <h2 class="work__title">Four projects, four problems worth solving.</h2>
+  </div>
+
+  <div class="work__grid">
+    <div class="tile tile--large">
+      <a class="project-tile" href="work/aurora.html" data-cursor="view" aria-label="Aurora — fintech onboarding redesign">
+        <div class="project-tile__reveal" style="background-image:linear-gradient(160deg,#1c1a3a,#3730A3);">
+          <h3>Aurora</h3>
+          <p>Fintech onboarding redesign</p>
+        </div>
+        <div class="project-tile__cover" style="background:#3730A3;">
+          <h3 style="color:#fff;">Aurora</h3>
+          <p style="color:rgba(255,255,255,0.75);">Fintech · Onboarding</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="tile tile--stackA">
+      <a class="project-tile" href="work/fieldnote.html" data-cursor="view" aria-label="Fieldnote — field research app">
+        <div class="project-tile__reveal" style="background-image:linear-gradient(160deg,#4a6b1c,#A3E635);">
+          <h3>Fieldnote</h3>
+          <p>Field research app</p>
+        </div>
+        <div class="project-tile__cover" style="background:#A3E635;">
+          <h3>Fieldnote</h3>
+          <p>Mobile · Field research</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="tile tile--stackB">
+      <a class="project-tile" href="work/loopback.html" data-cursor="view" aria-label="Loopback — analytics dashboard rebuild">
+        <div class="project-tile__reveal" style="background-image:linear-gradient(160deg,#7a2318,#FF6B5A);">
+          <h3>Loopback</h3>
+          <p>Analytics dashboard rebuild</p>
+        </div>
+        <div class="project-tile__cover" style="background:#FF6B5A;">
+          <h3 style="color:#fff;">Loopback</h3>
+          <p style="color:rgba(255,255,255,0.75);">Internal tools · Dashboard</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="tile tile--banner">
+      <a class="project-tile" href="work/halo.html" data-cursor="view" aria-label="Halo — accessibility design system">
+        <div class="project-tile__reveal" style="background-image:linear-gradient(120deg,#8a6300,#FFC845);">
+          <h3>Halo</h3>
+          <p>Accessibility-first design system</p>
+        </div>
+        <div class="project-tile__cover" style="background:#FFC845;">
+          <h3>Halo</h3>
+          <p>Design system · Accessibility</p>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <a class="work__seeall" href="work/index.html">See all projects →</a>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <p class="eyebrow" style="color:rgba(255,255,255,0.7);">About</p>
+  <h2>Interfaces are arguments. I try to make honest ones.</h2>
+  <p>I'm a UX designer working across research, interaction, and systems design. My process starts with the constraint nobody wants to say out loud, and ends with something people can actually use without a manual. Previously at [Company], [Company]. Based in [City].</p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2>Got something worth building?</h2>
+  <a class="contact__email" href="mailto:hello@jordanellis.design">hello@jordanellis.design</a>
+</section>
+
+<footer class="site-footer">
+  <span>© 2026 Jordan Ellis</span>
+  <span>Built with intent, not a template.</span>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

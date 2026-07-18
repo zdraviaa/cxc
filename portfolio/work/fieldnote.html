@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fieldnote — Jordan Ellis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<nav class="nav-rail" aria-label="Primary">
+  <div class="nav-rail__progress"><span></span></div>
+  <span class="nav-rail__logo">JORDAN ELLIS</span>
+  <ul class="nav-rail__list">
+    <li><a class="nav-rail__link" href="../index.html" data-section="hero">Home</a></li>
+    <li><a class="nav-rail__link" href="../index.html#work" data-section="work" aria-current="true">Work</a></li>
+    <li><a class="nav-rail__link" href="../index.html#about" data-section="about">About</a></li>
+    <li><a class="nav-rail__link" href="../index.html#contact" data-section="contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO — replace background-image with a real photo: url('../assets/fieldnote-hero.jpg') -->
+<header class="project-hero" style="background-image:linear-gradient(160deg,#243908,#A3E635);">
+  <div class="project-hero__content">
+    <p class="eyebrow" style="color:rgba(255,255,255,0.75);">Mobile {{TAGLINE}}middot; Field research</p>
+    <h1>Fieldnote</h1>
+    <p>A note-taking tool built for researchers working outdoors, offline, and with gloves on.</p>
+  </div>
+</header>
+
+<!-- PROCESS GALLERY — diagonal split, drop in process photos here.
+     Replace each background-image with: url('../assets/fieldnote-process-1.jpg') etc. -->
+<div class="process">
+  <div class="process__panel" style="background-image:linear-gradient(160deg,#243908,#A3E635);">
+    <span>Research &amp; discovery</span>
+  </div>
+  <div class="process__panel" style="background-image:linear-gradient(200deg,#0B0B0F,#3f5c17);">
+    <span>Prototyping</span>
+  </div>
+</div>
+
+<section class="project-section" style="background:var(--paper);">
+  <p class="eyebrow">The problem</p>
+  <h2>Notes that didn't survive the field</h2>
+  <p>Existing tools assumed a keyboard, a steady hand, and a signal. None of those were guaranteed on-site, so notes got lost or half-written.</p>
+</section>
+
+<section class="project-section" style="background:#3f5c17; color:#fff;">
+  <p class="eyebrow" style="color:rgba(255,255,255,0.75);">The outcome</p>
+  <h2>Capture that works with cold hands and no signal</h2>
+  <p>Large touch targets, offline-first sync, and voice capture as a first-class input, not an afterthought.</p>
+</section>
+
+<nav class="project-nav" aria-label="Project navigation">
+  <a href="../work/index.html">← All projects</a>
+  <a href="loopback.html">Next: Loopback →</a>
+</nav>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

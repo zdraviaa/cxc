@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loopback — Jordan Ellis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<nav class="nav-rail" aria-label="Primary">
+  <div class="nav-rail__progress"><span></span></div>
+  <span class="nav-rail__logo">JORDAN ELLIS</span>
+  <ul class="nav-rail__list">
+    <li><a class="nav-rail__link" href="../index.html" data-section="hero">Home</a></li>
+    <li><a class="nav-rail__link" href="../index.html#work" data-section="work" aria-current="true">Work</a></li>
+    <li><a class="nav-rail__link" href="../index.html#about" data-section="about">About</a></li>
+    <li><a class="nav-rail__link" href="../index.html#contact" data-section="contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO — replace background-image with a real photo: url('../assets/loopback-hero.jpg') -->
+<header class="project-hero" style="background-image:linear-gradient(160deg,#3a0f0a,#FF6B5A);">
+  <div class="project-hero__content">
+    <p class="eyebrow" style="color:rgba(255,255,255,0.75);">Internal tools {{TAGLINE}}middot; Dashboard</p>
+    <h1>Loopback</h1>
+    <p>Rebuilding an internal analytics dashboard that the team it was built for had quietly stopped using.</p>
+  </div>
+</header>
+
+<!-- PROCESS GALLERY — diagonal split, drop in process photos here.
+     Replace each background-image with: url('../assets/loopback-process-1.jpg') etc. -->
+<div class="process">
+  <div class="process__panel" style="background-image:linear-gradient(160deg,#3a0f0a,#FF6B5A);">
+    <span>Research &amp; discovery</span>
+  </div>
+  <div class="process__panel" style="background-image:linear-gradient(200deg,#0B0B0F,#7a2318);">
+    <span>Prototyping</span>
+  </div>
+</div>
+
+<section class="project-section" style="background:var(--paper);">
+  <p class="eyebrow">The problem</p>
+  <h2>A dashboard nobody opened</h2>
+  <p>Every metric the team needed was in there somewhere, buried under filters built for a different team a year earlier.</p>
+</section>
+
+<section class="project-section" style="background:#7a2318; color:#fff;">
+  <p class="eyebrow" style="color:rgba(255,255,255,0.75);">The outcome</p>
+  <h2>The three numbers people actually check</h2>
+  <p>Cut the dashboard to the handful of metrics people checked daily, with everything else one click deeper instead of on the surface.</p>
+</section>
+
+<nav class="project-nav" aria-label="Project navigation">
+  <a href="../work/index.html">← All projects</a>
+  <a href="halo.html">Next: Halo →</a>
+</nav>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
